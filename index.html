@@ -1480,8 +1480,9 @@
     .dm-pick .goal-link-btn { white-space: normal; text-align: center; line-height: 1.4; }
   }
   .scroll-hint { display: none; margin: 12px 0 -8px; text-align: center; font-size: 12px; font-weight: 700; color: var(--ink-mute); }
-  @media (max-width: 700px) { .scroll-hint.sh-700 { display: block; } }
-  @media (max-width: 810px) { .scroll-hint.sh-810 { display: block; } }
+  @media (max-width: 696px) { .scroll-hint.sh-696 { display: block; } }
+  @media (max-width: 656px), (min-width: 769px) and (max-width: 804px) { .scroll-hint.sh-804 { display: block; } }
+  @media print { .scroll-hint { display: none !important; } }
 </style>
 </head>
 <body>
@@ -2136,7 +2137,7 @@
         <button type="button" data-range="all" data-member-click="배당 표 전체 범위">1억~20억 전체</button>
       </div>
     </div>
-    <p class="scroll-hint sh-700" aria-hidden="true">← 옆으로 밀어 보세요 →</p>
+    <p class="scroll-hint sh-696" aria-hidden="true">← 옆으로 밀어 보세요 →</p>
     <div class="table-wrap">
       <table class="data-table dm-table" id="dm-table"></table>
     </div>
@@ -2195,7 +2196,7 @@
       <button type="button" class="dl-btn" id="dl-xlsx" data-member-click="엑셀 내려받기">엑셀(.xlsx) 내려받기</button>
       <span class="dl-note">엑셀에는 연도별 표와 적립기 월별 표가 함께 들어갑니다 (원 단위 숫자)</span>
     </div>
-    <p class="scroll-hint sh-810" aria-hidden="true">← 옆으로 밀어 보세요 →</p>
+    <p class="scroll-hint sh-804" aria-hidden="true">← 옆으로 밀어 보세요 →</p>
     <div class="table-wrap">
       <table class="data-table">
         <thead>
