@@ -5,6 +5,7 @@
 <script src="https://ttokjaetv.github.io/member-lock.js"></script>
 <script src="https://ttokjaetv.github.io/profile-v1.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="https://ttokjaetv.github.io/textsize-v1.js"></script>
 <title>현금흐름 역산 계산기 · 똑재TV</title>
 <link rel="icon" href="/favicon.ico">
 <meta name="description" content="은퇴 후 월 얼마가 필요한지 입력하면, 모아야 할 자산과 매달 적립금을 역산해드립니다. 4% Rule + 한국 통계 데이터 기반.">
@@ -333,6 +334,7 @@
     color: var(--accent-soft);
     font-weight: 600;
   }
+  @media (max-width: 420px) { .total-return-display, .total-return-value { flex-wrap: wrap; gap: 6px 12px; } .total-return-value { margin-left: auto; } }
 
   /* ETF 프리셋 버튼 (active 시 약간 다른 톤) */
   .preset-btn.etf-preset {
@@ -1102,9 +1104,11 @@
     }
 
     .grid-3, .grid-2 {
-      grid-template-columns: 1fr !important;
+      grid-template-columns: minmax(0, 1fr) !important;
       gap: 14px !important;
     }
+    .grid-3 > *, .grid-2 > * { min-width: 0; }
+    .src-item { overflow-x: auto; }
     .grid-4 {
       grid-template-columns: 1fr 1fr !important;
       gap: 10px !important;
@@ -1371,7 +1375,7 @@
     .cx-row { grid-template-columns: 24px 1fr; padding: 10px; }
     .cx-apply { grid-column: 1 / -1; width: 100%; }
     .cx-metrics { grid-template-columns: 1fr 1fr; }
-    .cx-opts, .cx-controls { flex-direction: column; align-items: stretch; gap: 10px; }
+    .cx-opts, .cx-controls { flex-direction: column; flex-wrap: nowrap; align-items: stretch; gap: 10px; }
     .cx-opt { justify-content: space-between; flex-wrap: wrap; }
     .cx-opt.cx-check { justify-content: flex-start; }
     .cx-opt-cap { flex-direction: column; align-items: flex-start; gap: 6px; }
